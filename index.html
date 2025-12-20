@@ -1131,6 +1131,618 @@
             </div>
         </section>
 
+        <!-- Conditionals Section -->
+        <section id="conditionals" class="section" data-category="intermediate">
+            <h2>
+                <i class="fas fa-code-branch"></i>
+                Conditional Logic
+            </h2>
+            
+            <div class="accordion">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <h3>IF/THEN Statements</h3>
+                    <i class="fas fa-chevron-down accordion-icon"></i>
+                </div>
+                <div class="accordion-content">
+                    <div class="examples-grid">
+                        <div class="example-card">
+                            <div class="example-title">Ternary Operator</div>
+                            <div class="example-desc">Simple if-else in one line</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ $json.status === 'active' ? 'Yes' : 'No' }}
+{{ $json.age >= 18 ? 'Adult' : 'Minor' }}
+{{ $json.score > 50 ? 'Pass' : 'Fail' }}</code></pre>
+                            </div>
+                        </div>
+                        
+                        <div class="example-card">
+                            <div class="example-title">Null Coalescing</div>
+                            <div class="example-desc">Provide defaults for missing values</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ $json.name ?? 'Unknown' }}
+{{ $json.email || 'no-email@example.com' }}
+{{ $json.count ?? 0 }}</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="example-card">
+                            <div class="example-title">Multiple Conditions</div>
+                            <div class="example-desc">Complex conditional logic</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ $json.a && $json.b ? 'Both true' : 'Not both' }}
+{{ $json.x || $json.y ? 'At least one' : 'Neither' }}
+{{ !$json.deleted ? 'Active' : 'Deleted' }}</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="example-card">
+                            <div class="example-title">Nested Ternary</div>
+                            <div class="example-desc">Multiple condition levels</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ $json.score >= 90 ? 'A' : 
+   $json.score >= 80 ? 'B' : 
+   $json.score >= 70 ? 'C' : 'F' }}</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Math Section -->
+        <section id="math" class="section" data-category="intermediate">
+            <h2>
+                <i class="fas fa-calculator"></i>
+                Mathematical Operations
+            </h2>
+            
+            <div class="accordion">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <h3>Calculations & Rounding</h3>
+                    <i class="fas fa-chevron-down accordion-icon"></i>
+                </div>
+                <div class="accordion-content">
+                    <div class="examples-grid">
+                        <div class="example-card">
+                            <div class="example-title">Basic Arithmetic</div>
+                            <div class="example-desc">Standard math operations</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ $json.price * $json.quantity }}
+{{ $json.total / $json.count }}
+{{ $json.base + $json.tax }}
+{{ $json.gross - $json.discount }}</code></pre>
+                            </div>
+                        </div>
+                        
+                        <div class="example-card">
+                            <div class="example-title">Rounding Functions</div>
+                            <div class="example-desc">Control decimal precision</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ Math.round($json.value) }}
+{{ Math.floor($json.price) }}
+{{ Math.ceil($json.quantity) }}
+{{ $json.amount.toFixed(2) }}</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="example-card">
+                            <div class="example-title">Percentages</div>
+                            <div class="example-desc">Calculate percentages</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ ($json.part / $json.total * 100).toFixed(1) }}%
+{{ $json.price * (1 + $json.taxRate / 100) }}
+{{ $json.original * (1 - $json.discount / 100) }}</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="example-card">
+                            <div class="example-title">Min/Max/Random</div>
+                            <div class="example-desc">Comparison and random values</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ Math.min($json.a, $json.b) }}
+{{ Math.max(...$json.values) }}
+{{ Math.random() }}
+{{ Math.abs($json.difference) }}</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Objects Section -->
+        <section id="objects" class="section" data-category="intermediate">
+            <h2>
+                <i class="fas fa-cube"></i>
+                Object Manipulation
+            </h2>
+            
+            <div class="accordion">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <h3>Object Operations</h3>
+                    <i class="fas fa-chevron-down accordion-icon"></i>
+                </div>
+                <div class="accordion-content">
+                    <div class="examples-grid">
+                        <div class="example-card">
+                            <div class="example-title">Object Keys & Values</div>
+                            <div class="example-desc">Extract keys and values from objects</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ Object.keys($json.data) }}
+{{ Object.values($json.config) }}
+{{ Object.entries($json.settings) }}</code></pre>
+                            </div>
+                        </div>
+                        
+                        <div class="example-card">
+                            <div class="example-title">Merge Objects</div>
+                            <div class="example-desc">Combine multiple objects</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ {...$json.defaults, ...$json.overrides} }}
+{{ Object.assign({}, $json.base, $json.extra) }}</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="example-card">
+                            <div class="example-title">Dynamic Property Access</div>
+                            <div class="example-desc">Access properties dynamically</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ $json[$json.fieldName] }}
+{{ $json.data[$json.key] }}
+{{ $json['field-with-dashes'] }}</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="example-card">
+                            <div class="example-title">Check Property Exists</div>
+                            <div class="example-desc">Verify if a property exists</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ 'email' in $json }}
+{{ $json.hasOwnProperty('name') }}
+{{ $json.field !== undefined }}</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Multi-Node Section -->
+        <section id="multi-node" class="section" data-category="advanced">
+            <h2>
+                <i class="fas fa-project-diagram"></i>
+                Multi-Node Data
+            </h2>
+            
+            <div class="accordion">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <h3>Cross-Node Access</h3>
+                    <i class="fas fa-chevron-down accordion-icon"></i>
+                </div>
+                <div class="accordion-content">
+                    <div class="examples-grid">
+                        <div class="example-card">
+                            <div class="example-title">Access Previous Node</div>
+                            <div class="example-desc">Get data from upstream nodes</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ $('HTTP Request').item.json.data }}
+{{ $('Set').first().json.userId }}
+{{ $input.first().json.email }}</code></pre>
+                            </div>
+                        </div>
+                        
+                        <div class="example-card">
+                            <div class="example-title">All Items from Node</div>
+                            <div class="example-desc">Work with all items from a node</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ $('Get Users').all() }}
+{{ $('API Call').all().length }}
+{{ $('Fetch Data').all().map(i => i.json.id) }}</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="example-card">
+                            <div class="example-title">Workflow Variables</div>
+                            <div class="example-desc">Access workflow-level data</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ $workflow.id }}
+{{ $workflow.name }}
+{{ $execution.id }}
+{{ $runIndex }}</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="example-card">
+                            <div class="example-title">Context & Environment</div>
+                            <div class="example-desc">Access environment variables</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ $env.API_KEY }}
+{{ $vars.baseUrl }}
+{{ $itemIndex }}</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Error Handling Section -->
+        <section id="error-handling" class="section" data-category="advanced">
+            <h2>
+                <i class="fas fa-shield-alt"></i>
+                Error Handling
+            </h2>
+            
+            <div class="feature-highlight">
+                <h4>💡 Pro Tip: Always use safe access patterns</h4>
+                <p>Prevent workflow failures by using optional chaining (?.) and nullish coalescing (??)</p>
+            </div>
+
+            <div class="accordion">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <h3>Safe Access Patterns</h3>
+                    <i class="fas fa-chevron-down accordion-icon"></i>
+                </div>
+                <div class="accordion-content">
+                    <div class="examples-grid">
+                        <div class="example-card">
+                            <div class="example-title">Optional Chaining</div>
+                            <div class="example-desc">Safely access nested properties</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ $json.user?.email }}
+{{ $json.data?.items?.[0]?.name }}
+{{ $json.response?.body?.result }}</code></pre>
+                            </div>
+                        </div>
+                        
+                        <div class="example-card">
+                            <div class="example-title">Default Values</div>
+                            <div class="example-desc">Provide fallbacks for missing data</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ $json.name ?? 'Anonymous' }}
+{{ $json.count ?? 0 }}
+{{ $json.items ?? [] }}</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="example-card">
+                            <div class="example-title">Type Checking</div>
+                            <div class="example-desc">Verify data types before use</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ typeof $json.value === 'string' }}
+{{ Array.isArray($json.items) }}
+{{ $json.data !== null && $json.data !== undefined }}</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="example-card">
+                            <div class="example-title">Empty Value Handling</div>
+                            <div class="example-desc">Handle empty strings and arrays</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ $json.text?.trim() || 'No text' }}
+{{ $json.items?.length > 0 ? $json.items : ['default'] }}
+{{ $json.value === '' ? 'Empty' : $json.value }}</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Advanced Section -->
+        <section id="advanced" class="section" data-category="advanced">
+            <h2>
+                <i class="fas fa-rocket"></i>
+                Advanced Patterns
+            </h2>
+            
+            <div class="accordion">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <h3>Regex & Complex Transformations</h3>
+                    <i class="fas fa-chevron-down accordion-icon"></i>
+                </div>
+                <div class="accordion-content">
+                    <div class="examples-grid">
+                        <div class="example-card">
+                            <div class="example-title">Regex Matching</div>
+                            <div class="example-desc">Pattern matching with regular expressions</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ $json.text.match(/\d+/g) }}
+{{ $json.email.match(/^[\w-\.]+@([\w-]+\.)+[\w-]{2,4}$/) }}
+{{ $json.phone.replace(/\D/g, '') }}</code></pre>
+                            </div>
+                        </div>
+                        
+                        <div class="example-card">
+                            <div class="example-title">JSON Parse/Stringify</div>
+                            <div class="example-desc">Convert between JSON and strings</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ JSON.parse($json.jsonString) }}
+{{ JSON.stringify($json.data) }}
+{{ JSON.stringify($json.obj, null, 2) }}</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="example-card">
+                            <div class="example-title">Array Reduce</div>
+                            <div class="example-desc">Aggregate array values</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ $json.items.reduce((sum, i) => sum + i.price, 0) }}
+{{ $json.numbers.reduce((a, b) => a + b, 0) }}
+{{ $json.orders.reduce((acc, o) => acc + o.qty, 0) }}</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="example-card">
+                            <div class="example-title">Unique Values</div>
+                            <div class="example-desc">Get unique items from array</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ [...new Set($json.tags)] }}
+{{ $json.items.filter((v, i, a) => a.indexOf(v) === i) }}
+{{ [...new Set($json.users.map(u => u.role))] }}</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- API Helpers Section -->
+        <section id="api-helpers" class="section" data-category="advanced">
+            <h2>
+                <i class="fas fa-globe"></i>
+                API & HTTP Helpers
+            </h2>
+            
+            <div class="accordion">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <h3>URL & Request Building</h3>
+                    <i class="fas fa-chevron-down accordion-icon"></i>
+                </div>
+                <div class="accordion-content">
+                    <div class="examples-grid">
+                        <div class="example-card">
+                            <div class="example-title">URL Construction</div>
+                            <div class="example-desc">Build dynamic URLs</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ `https://api.example.com/users/${$json.userId}` }}
+{{ $json.baseUrl + '/api/v1/' + $json.endpoint }}
+{{ encodeURIComponent($json.query) }}</code></pre>
+                            </div>
+                        </div>
+                        
+                        <div class="example-card">
+                            <div class="example-title">Query Parameters</div>
+                            <div class="example-desc">Build query strings</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ `?page=${$json.page}&limit=${$json.limit}` }}
+{{ new URLSearchParams($json.params).toString() }}
+{{ `&filter=${encodeURIComponent($json.filter)}` }}</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="example-card">
+                            <div class="example-title">Headers</div>
+                            <div class="example-desc">Dynamic header values</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ `Bearer ${$json.token}` }}
+{{ `Basic ${Buffer.from($json.user + ':' + $json.pass).toString('base64')}` }}
+{{ $json.apiKey }}</code></pre>
+                            </div>
+                        </div>
+
+                        <div class="example-card">
+                            <div class="example-title">Response Handling</div>
+                            <div class="example-desc">Process API responses</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ $json.response?.data ?? [] }}
+{{ $json.statusCode === 200 ? 'Success' : 'Failed' }}
+{{ $json.headers['content-type'] }}</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Real-World Examples Section -->
+        <section id="real-world" class="section" data-category="advanced">
+            <h2>
+                <i class="fas fa-briefcase"></i>
+                Real-World Examples
+            </h2>
+            
+            <div class="accordion">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <h3>User Management</h3>
+                    <i class="fas fa-chevron-down accordion-icon"></i>
+                </div>
+                <div class="accordion-content">
+                    <div class="examples-grid">
+                        <div class="example-card">
+                            <div class="example-title">Full Name from Parts</div>
+                            <div class="example-desc">Combine name fields</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ `${$json.firstName} ${$json.lastName}`.trim() }}
+{{ [$json.title, $json.firstName, $json.lastName].filter(Boolean).join(' ') }}</code></pre>
+                            </div>
+                        </div>
+                        
+                        <div class="example-card">
+                            <div class="example-title">Email Validation</div>
+                            <div class="example-desc">Check if email is valid</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ /^[\w-\.]+@([\w-]+\.)+[\w-]{2,4}$/.test($json.email) }}
+{{ $json.email.includes('@') && $json.email.includes('.') }}</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <h3>E-Commerce</h3>
+                    <i class="fas fa-chevron-down accordion-icon"></i>
+                </div>
+                <div class="accordion-content">
+                    <div class="examples-grid">
+                        <div class="example-card">
+                            <div class="example-title">Order Total</div>
+                            <div class="example-desc">Calculate order totals</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ $json.items.reduce((sum, item) => sum + (item.price * item.qty), 0).toFixed(2) }}
+{{ ($json.subtotal + $json.shipping - $json.discount).toFixed(2) }}</code></pre>
+                            </div>
+                        </div>
+                        
+                        <div class="example-card">
+                            <div class="example-title">Format Currency</div>
+                            <div class="example-desc">Display prices properly</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ '$' + $json.price.toFixed(2) }}
+{{ new Intl.NumberFormat('en-US', {style: 'currency', currency: 'USD'}).format($json.amount) }}</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="accordion">
+                <div class="accordion-header" onclick="toggleAccordion(this)">
+                    <h3>Data Processing</h3>
+                    <i class="fas fa-chevron-down accordion-icon"></i>
+                </div>
+                <div class="accordion-content">
+                    <div class="examples-grid">
+                        <div class="example-card">
+                            <div class="example-title">Group by Field</div>
+                            <div class="example-desc">Group array items by property</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ $json.items.reduce((groups, item) => {
+  const key = item.category;
+  groups[key] = groups[key] || [];
+  groups[key].push(item);
+  return groups;
+}, {}) }}</code></pre>
+                            </div>
+                        </div>
+                        
+                        <div class="example-card">
+                            <div class="example-title">Sort by Date</div>
+                            <div class="example-desc">Sort items chronologically</div>
+                            <div class="code-block">
+                                <button class="copy-btn" onclick="copyCode(this)">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <pre><code>{{ $json.items.sort((a, b) => new Date(b.date) - new Date(a.date)) }}
+{{ $json.events.sort((a, b) => a.timestamp - b.timestamp) }}</code></pre>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
     </div>
 
     <!-- Footer -->
