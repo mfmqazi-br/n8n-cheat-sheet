@@ -7,6 +7,6 @@
     "start": "python -m http.server 8000"
   },
   "keywords": ["n8n", "cheat-sheet", "automation", "workflow"],
-  "author": "Kookylo",
+  "author": "mfmqazi",
   "license": "MIT"
 }

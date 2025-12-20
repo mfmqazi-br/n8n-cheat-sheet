@@ -4,11 +4,11 @@
 
 **The most comprehensive interactive reference for n8n expressions & functions**
 
-[![GitHub stars](https://img.shields.io/github/stars/Kookylo/n8n-ultimate-cheat-sheet?style=social)](https://github.com/Kookylo/n8n-ultimate-cheat-sheet/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/Kookylo/n8n-ultimate-cheat-sheet?style=social)](https://github.com/Kookylo/n8n-ultimate-cheat-sheet/network/members)
-[![GitHub issues](https://img.shields.io/github/issues/Kookylo/n8n-ultimate-cheat-sheet)](https://github.com/Kookylo/n8n-ultimate-cheat-sheet/issues)
+[![GitHub stars](https://img.shields.io/github/stars/mfmqazi/n8n-cheat-sheet?style=social)](https://github.com/mfmqazi/n8n-cheat-sheet/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/mfmqazi/n8n-cheat-sheet?style=social)](https://github.com/mfmqazi/n8n-cheat-sheet/network/members)
+[![GitHub issues](https://img.shields.io/github/issues/mfmqazi/n8n-cheat-sheet)](https://github.com/mfmqazi/n8n-cheat-sheet/issues)
 
-[📖 View Live Interactive Cheat Sheet](https://kookylo.github.io/n8n-ultimate-cheat-sheet(https://n8ncheaters.codeshiftautomations.online/)(https://n8ncheaters.codeshiftautomations.online/)) • [🐛 Report Bug](https://github.com/Kookylo/n8n-ultimate-cheat-sheet/issues) • [💡 Request Feature](https://github.com/Kookylo/n8n-ultimate-cheat-sheet/issues)
+[📖 View Live Interactive Cheat Sheet](https://mfmqazi.github.io/n8n-cheat-sheet/) • [🐛 Report Bug](https://github.com/mfmqazi/n8n-cheat-sheet/issues) • [💡 Request Feature](https://github.com/mfmqazi/n8n-cheat-sheet/issues)
 
 </div>
 
@@ -94,8 +94,8 @@ Want to run this locally or contribute?
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/Kookylo/n8n-ultimate-cheat-sheet.git
-   cd n8n-ultimate-cheat-sheet
+   git clone https://github.com/mfmqazi/n8n-cheat-sheet.git
+   cd n8n-cheat-sheet
    ```
 
 2. **Open in browser:**
@@ -111,7 +111,7 @@ Want to run this locally or contribute?
 This is a **community-driven** resource! Help make it even better:
 
 ### 🎯 Ways to Contribute
-- 🐛 **Report Issues** - Found something wrong? [Open an issue](https://github.com/Kookylo/n8n-ultimate-cheat-sheet/issues)
+- 🐛 **Report Issues** - Found something wrong? [Open an issue](https://github.com/mfmqazi/n8n-cheat-sheet/issues)
 - 💡 **Suggest Functions** - Know a useful pattern? Share it!
 - 📖 **Improve Examples** - Make examples clearer or add use cases
 - 🌍 **Add Translations** - Help make this global
@@ -162,7 +162,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 **⭐ Star this repo if it helped you!**
 
-**Made with ❤️ for the n8n community by [Kookylo](https://github.com/Kookylo)**
+**Made with ❤️ for the n8n community by [mfmqazi](https://github.com/mfmqazi)**
 
 [🔝 Back to Top](#-n8n-ultimate-cheat-sheet---interactive-reference)
 
